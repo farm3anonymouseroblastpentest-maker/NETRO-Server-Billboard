@@ -1,0 +1,5 @@
+-- GitHub_Loader.lua
+-- Roblox does not automatically execute source code stored in GitHub.
+-- Recommended: review NETRO_Server.lua and paste it into a normal Script
+-- in ServerScriptService in an experience you own or are authorized to edit.
+-- This project intentionally avoids remote code execution/loadstring.
